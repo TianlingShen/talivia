@@ -145,3 +145,24 @@ See [SECURITY.md](SECURITY.md) for vulnerability reporting and deployment guidan
 [CONTRIBUTING.md](CONTRIBUTING.md) for the development workflow.
 
 Talivia is licensed under the [MIT License](LICENSE).
+
+
+## Docker
+
+### Build the image
+```bash
+docker build -t TianlingShen/talivia:latest .
+```
+
+### Run locally
+```bash
+docker run -p 8080:8080 \
+  -e DATABASE_URL=jdbc:sqlite:/data/talivia.db \
+  -v $(pwd)/data:/data \
+  TianlingShen/talivia:latest
+```
+
+### Docker Compose (includes Postgres)
+```bash
+docker-compose up -d
+```
