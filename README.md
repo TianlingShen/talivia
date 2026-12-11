@@ -166,3 +166,12 @@ docker run -p 8080:8080 \
 ```bash
 docker-compose up -d
 ```
+
+
+## 🔌 Extension Notes
+Compatibility varies by runtime version.
+Check release notes before upgrade.
+## 🤝 Contributing
+Feature requests and compatibility fixes are welcomed.
+## 📄 License
+MIT
