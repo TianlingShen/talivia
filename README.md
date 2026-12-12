@@ -175,3 +175,26 @@ Check release notes before upgrade.
 Feature requests and compatibility fixes are welcomed.
 ## 📄 License
 MIT
+
+
+## Quick Example
+
+Here is the classic "Hello talivia" in under 10 lines:
+
+```java
+@RestController
+public class HelloController {
+    private final taliviaClient talivia;
+
+    public HelloController(taliviaClient talivia) {
+        this.talivia = talivia;
+    }
+
+    @GetMapping("/hello/{name}")
+    public Greeting hello(@PathVariable String name) {
+        return talivia.greet(name);
+    }
+}
+```
+
+Build, run, and open `http://localhost:8080/hello/world` — done!
